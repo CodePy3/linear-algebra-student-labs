@@ -80,7 +80,20 @@ def lu_factorisation(A):
     # construct arrays of zeros with dtype float
     L, U = np.zeros_like(A, dtype=float), np.zeros_like(A, dtype=float)
 
-    # TODO: fill in L and U
+    # Building U and L
+    for i in range(n):
+        L[i,i] = 1
+        for j in range(i,m):
+            Usum = 0
+            for k in range(i):
+                Usum += L[i,k]*U[k,j]
+            U[i,j] = A[i,j] - Usum
+
+        for r in range(i+1,n):
+            sum = 0
+            for k in range(i):
+                sum += L[r,k]*U[k,i]
+            L[r,i] = (A[r,i] - sum) / U[i,i]
 
     return L, U
 
@@ -182,13 +195,52 @@ def runtime_comparison():
     matrix sizes, produce a log-log plot comparing the two, and save it
     to "plot.png" (the autograder looks for this exact filename).
     """
-    # TODO: implement the timing loop and plot, e.g.
-    # import time
-    # from matplotlib import pyplot as plt
-    #
-    # sizes = [2**j for j in range(1, 8)]
-    # ...
-    # plt.savefig("plot.png")
+    import time
+    
+    matrixSize = 2
+    gaussianTimes = []
+    LUtimes = []
+    matrixSizes = []
+    while matrixSize < 500:
+        A_large, b_large, x_large = generate_safe_system(matrixSize)
+        start_time1 = time.perf_counter()
+        gaussian_elimination(A_large,b_large)
+        end_time1 = time.perf_counter()
+        
+        gaussianTime1 = (end_time1 - start_time1)
+        gaussianTimes.append(gaussianTime1)
+    
+        start_time2 = time.perf_counter()
+        lu_factorisation(A_large)
+        end_time2 = time.perf_counter()
+            
+        LUtime1 = (end_time2 - start_time2)
+        LUtimes.append(LUtime1)
+        matrixSizes.append(matrixSize)
+        matrixSize = matrixSize*2
+
+
+
+
+    import matplotlib.pyplot as plt
+
+    plt.figure(figsize=(8, 5))            
+
+
+    plt.loglog(matrixSizes, gaussianTimes, "o-", label="Gaussian Elim")
+    plt.loglog(matrixSizes, LUtimes, "s-", label="LU Factorisation")
+
+
+
+
+    plt.xlabel("Matrix size")
+    plt.ylabel("Time (s)")
+    plt.title("Gaussian vs LU factorisation")
+
+    plt.legend()                        
+    plt.tight_layout()          
+
+    plt.savefig("plot.png")
 
 
 if __name__ == "__main__":
