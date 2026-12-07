@@ -1,0 +1,85 @@
+Model,Eng Size,MSRP,Type,Country,Weight (kg),Urban (Mpl),Motorway (Mpl)
+A4,1.8,25550,Sedan,Germany,1475,5.8,8.2
+3_Series,2.5,28100,Sedan,Germany,1460,5.3,7.7
+G35,3.5,28150,Sedan,Japan,1513,4.8,6.9
+X-Type,2.5,29330,Sedan,England,1555,5,7.4
+C-class,1.8,29250,Sedan,Germany,1474,5.8,7.9
+A6,2.7,42650,Sedan,Germany,1740,4.8,6.6
+5_Series,2.5,39800,Sedan,Germany,1555,5,7.4
+S-Type,3,43730,Sedan,England,1713,4.8,6.9
+GS_300,3,38875,Sedan,Japan,1655,4.8,6.6
+E-class,3.2,50575,Sedan,Germany,1674,5,7.1
+Focus_SE,2,15155,Sedan,US,1182,6.9,8.7
+PT_Cruiser,2.4,17490,Sedan,US,1407,5.8,7.7
+Sentra,1.8,14400,Sedan,Japan,1171,7.4,9.5
+Aerio,2.3,15199,Sedan,Japan,1214,6.6,8.2
+Corolla_LE,1.8,14780,Sedan,Japan,1145,8.5,10.6
+Civic_LX,1.7,16160,Sedan,Japan,1182,7.7,10
+Elantra,2,15155,Sedan,Korea,1182,6.9,8.7
+Accord_LX,2.4,20100,Sedan,Japan,1435,6.3,8.7
+Sonata,2.4,16799,Sedan,Korea,1459,5.8,7.9
+Altima,2.5,19200,Sedan,Japan,1401,6.1,7.7
+Camry_SE,2.4,20705,Sedan,Japan,1445,6.1,8.5
+Passat_GL,1.8,22855,Sedan,Germany,1507,5.5,7.9
+Impala_LS,3.8,24685,Sedan,US,1572,5.3,7.9
+Intrepid_SXT,3.5,25105,Sedan,US,1609,5,7.1
+Taurus_SES,3,21805,Sedan,US,1500,5,6.9
+Grand_Prix_GT2,3.8,24075,Sedan,US,1580,5.3,7.9
+LeSabre,3.8,25865,Sedan,US,1618,5.3,7.7
+Concorde_Lxi,3.5,26210,Sedan,US,1609,5,7.1
+Crown_Victoria_LX,4.6,27220,Sedan,US,1840,4.5,6.6
+Grand_Marquis_GS,4.6,25520,Sedan,US,1795,4.5,6.6
+Avalon_XL,3,26965,Sedan,Japan,1555,5.5,7.7
+LS_430,4.3,55375,Sedan,Japan,1810,4.8,6.6
+A8_L,4.2,68500,Sedan,Germany,1995,4.5,6.3
+745i,4.4,69300,Sedan,Germany,1985,4.8,6.9
+XJ-Series,4.2,69330,Sedan,England,1725,4.8,7.4
+S-Class,4.3,74250,Sedan,Germany,1887,4.5,6.3
+TL_3.2,3.2,32650,Sedan,Japan,1622,5.3,7.4
+CTS,3.2,30650,Sedan,US,1592,5,6.9
+ES_330,3.3,31725,Sedan,Japan,1569,5.3,7.7
+Prius,1.5,20295,Sedan,Japan,1311,15.9,13.5
+S40_TS,2.5,26990,Sedan,Sweden,1418,5.8,8.2
+9-5_Aero,2.3,39860,Sedan,Sweden,1574,5,7.4
+TSX,2.4,26490,Sedan,Japan,1505,5.8,8.2
+Jetta_GLI,2.8,23210,Sedan,Germany,1442,5.5,7.7
+Viper,8.3,81090,Sedan,US,1547,3.2,5.5
+Cooper,1.6,19899,Sedan,England,1215,6.3,8.7
+Caravan_SE,2.4,18330,Minivan,US,1773,5.5,7.1
+Venture_Plus,3.4,21475,Minivan,US,1678,5,6.9
+Sedona_EX,3.5,22085,Minivan,Korea,2178,4,5.3
+MPV_LX,3,23490,Minivan,Japan,1711,4.8,6.6
+Montana_FWD,3.4,23335,Minivan,US,1725,5,6.9
+Freestar_SE,3.9,26390,Minivan,US,1939,4.5,6.1
+Astro_LS,4.3,25230,Minivan,US,1955,4.2,5.3
+Odyssey_EX,3.5,26990,Minivan,Japan,1980,4.8,6.6
+Sienna_LE,3.3,24480,Minivan,Japan,1869,5,7.1
+Legacy_L,2.5,21520,Wagon,Japan,1542,5.8,7.4
+V40,1.9,25700,Wagon,Sweden,1280,5.8,7.7
+xB,1.5,14480,Wagon,Japan,1120,7.9,9
+Vibe,1.8,16605,Wagon,US,1225,7.7,9.5
+Matrix,1.8,15470,Wagon,Japan,1250,7.1,8.5
+Ranier_CXL,4.2,38645, SUV,US,2099,4,5.5
+FX35,3.5,36050, SUV,Japan,1912,4.2,5.8
+Mountaineer,4.6,38335, SUV,US,2052,3.7,5
+Touareg,3.2,35900, SUV,Germany,2307,4,5.3
+XC90_T6,2.9,40695, SUV,Sweden,2104,4,5.3
+Explorer_XLT,4.6,32605, SUV,US,2027,4,5
+Trailblazer_LT,4.2,32170, SUV,US,2094,4,5.5
+Envoy_XL,4.2,33470, SUV,US,2253,4,5.3
+Grand_Cherokee_Freedom,4.7,33142, SUV,US,1906,4,5.3
+Bravada,4.2,35870, SUV,US,2087,4,5.5
+Espedition_XLT,5.4,37475, SUV,US,2572,3.4,4.5
+Tahoe_SLE,4.8,37200, SUV,US,2387,4,5
+Yukon_SLE,4.8,37810, SUV,US,2387,4,5
+Sequoia_SR5,4.7,35155, SUV,Japan,2390,3.7,4.5
+H2_Lux,6,52920, SUV,US,2903,2.9,2.9
+Escalade,6,55110, SUV,US,2527,3.4,4.5
+Range_Rover_HSE,4.4,72285, SUV,England,2440,3.2,4.2
+Navigator_Ultimate,5.4,56140, SUV,US,2740,4.5,3.2
+G500,5,76900, SUV,Germany,2460,3.2,3.7
+Element_EX,2.4,19700, SUV,Japan,1561,5.8,6.9
+Escape_XLS,3,20400, SUV,US,1443,5,6.6
+Liberty_Sport,2.4,18380, SUV,US,1655,5,6.3
+Xterra_XE,3.3,20500, SUV,Japan,1713,4,5
+VUE,2.2,19005, SUV,US,1479,5.8,7.4
